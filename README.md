@@ -16,21 +16,24 @@ Il s'agit d'un site statique (HTML, CSS, JS), sans dépendance ni build, publié
 
 ## Questions du formulaire
 
-1. Vous êtes… (investisseur / entrepreneur / famille / un peu de tout)
-2. Ce que vous voulez faire à Dubaï (plusieurs choix : business, immobilier, gestion de portefeuille, résidence, logement et écoles, banque)
-3. Pays de résidence. L'indicatif WhatsApp est pré-rempli d'après le pays choisi.
-4. Horizon
-5. Prénom
-6. WhatsApp
-7. E-mail
-8. Message (facultatif)
-9. Récapitulatif et consentement, puis envoi
+Mise à jour du 29/11/2026 : une seule réponse par question, pour qualifier chaque demande.
+
+1. Objectif principal à Dubaï (un seul choix : business, achat immobilier, gestion locative, visa et résidence, famille, études, banque)
+2. Précision selon l'objectif (stade du projet d'entreprise, but de l'achat, état du bien, type de résidence, composition du foyer, niveau d'études, type de compte)
+3. Budget d'achat (seulement pour l'objectif « Acheter un bien immobilier »)
+4. Situation professionnelle
+5. Horizon
+6. Prénom
+7. WhatsApp (pays + numéro)
+8. E-mail, puis code de vérification
+
+Dans Oleadoo, les réponses arrivent en français dans les notes du lead : Objectif, Précision, Budget, Situation, Horizon.
 
 Raccourcis clavier : lettres A, B, C… pour choisir, Entrée pour valider, Maj + Entrée pour aller à la ligne, Échap pour fermer.
 
 Le lien `…/#inscription` ouvre directement le formulaire. Utilisez-le en bio Instagram ou en story.
 
-Les cartes « Investisseur / Entrepreneur / Une famille » ouvrent le formulaire avec le profil déjà choisi : il commence à la question 2.
+Les cartes « Entrepreneur / Famille / Études » ouvrent le formulaire avec l'objectif déjà choisi : il commence à la question 2. La carte « Investisseur » pose la question 1 (immobilier, gestion ou résidence).
 
 ## Où vont les inscriptions : Oleadoo (CRM de Cevitas)
 

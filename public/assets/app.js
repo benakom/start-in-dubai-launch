@@ -88,31 +88,63 @@
   // Profil déduit du projet, ou choisi sur une carte « Vous êtes… » de la page (on ne repose alors pas la question).
   const PROFILE_LABEL = { investir: "Investisseur", societe: "Entrepreneur", famille: "Famille", etudes: "Étudiant / parents" };   // CRM (français)
   const NEED_PROFILE = { business: "societe", immobilier: "investir", portefeuille: "investir", residence: "investir", famille: "famille", etudes: "etudes" };
-  const PRESET_NEEDS = { investir: ["immobilier", "residence"], societe: ["business"], famille: ["famille"], etudes: ["etudes"] };
+  // Carte « Vous êtes… » : l'objectif est connu d'avance, sauf pour l'investisseur (immobilier, résidence ou gestion : on lui pose la question).
+  const PRESET_GOAL = { societe: "business", famille: "famille", etudes: "etudes" };
+  const GOALS = ["business", "immobilier", "portefeuille", "residence", "famille", "etudes", "banque"];
+  // Question de précision posée selon l'objectif choisi (une seule réponse à chaque fois).
+  const DETAIL = {
+    business: ["bz_1", "bz_2", "bz_3", "bz_4"], immobilier: ["im_1", "im_2", "im_3", "im_4"], portefeuille: ["pf_1", "pf_2", "pf_3", "pf_4"],
+    residence: ["rs_1", "rs_2", "rs_3", "rs_4"], famille: ["fa_1", "fa_2", "fa_3"], etudes: ["et_1", "et_2", "et_3"], banque: ["bq_1", "bq_2", "bq_3"],
+  };
+  const BUDGET = ["bd_1", "bd_2", "bd_3", "bd_4", "bd_5"], SITUATION = ["st_1", "st_2", "st_3", "st_4", "st_5"];
   // libellés envoyés au CRM : toujours en français, quelle que soit la langue de la page
   const FR = { business: "Créer ou développer mon business", immobilier: "Acheter un bien immobilier", portefeuille: "Faire louer et gérer mon bien",
     residence: "Visa, résidence, Golden Visa", famille: "Installer ma famille (logement, santé, démarches)",
     etudes: "Études supérieures de mon fils ou ma fille : université, visa, logement", banque: "Ouvrir un compte bancaire",
+    bz_1: "Crée sa première société", bz_2: "A déjà une société, ouvre une structure à Dubaï", bz_3: "Indépendant ou consultant (freelance)", bz_4: "A déjà une société aux Émirats à développer",
+    im_1: "Investissement locatif", im_2: "Revente avec plus-value", im_3: "Pour y habiter", im_4: "Résidence par l'investissement",
+    pf_1: "Bien livré, prêt à louer", pf_2: "Bien en cours de construction", pf_3: "Bien déjà loué, veut changer de gestion", pf_4: "N'a pas encore acheté",
+    rs_1: "Golden Visa", rs_2: "Résidence par sa société ou comme investisseur", rs_3: "Résidence comme salarié ou travailleur à distance", rs_4: "Ne sait pas encore, à orienter",
+    fa_1: "S'installe seul(e)", fa_2: "S'installe en couple", fa_3: "Famille avec enfants à scolariser",
+    et_1: "Licence ou bachelor", et_2: "Master ou MBA", et_3: "Niveau pas encore décidé",
+    bq_1: "Compte personnel", bq_2: "Compte professionnel (société)", bq_3: "Compte personnel et professionnel",
+    bd_1: "Moins de 150 000 €", bd_2: "150 000 à 300 000 €", bd_3: "300 000 à 600 000 €", bd_4: "Plus de 600 000 €", bd_5: "Préfère en parler avec un conseiller",
+    st_1: "Chef d'entreprise", st_2: "Indépendant ou profession libérale", st_3: "Salarié ou cadre", st_4: "Investisseur ou rentier", st_5: "Étudiant, retraité ou autre",
     hz_1: "Dans les 3 prochains mois", hz_2: "Dans 3 à 6 mois", hz_3: "Dans 6 à 12 mois", hz_4: "Je me renseigne pour plus tard" };
+  const opts = (keys, pre = "") => keys.map((v) => ({ v, l: tr(pre + v) }));
+  // « goal » : étape posée seulement pour cet objectif
   const STEPS = [
-    { id: "needs", type: "multi", q: tr("q_needs"), help: tr("h_needs"),
-      options: ["business", "immobilier", "portefeuille", "residence", "famille", "etudes", "banque"].map((v) => ({ v, l: tr("o_" + v) })) },
-    { id: "horizon", type: "single", q: tr("q_horizon"), options: ["hz_1", "hz_2", "hz_3", "hz_4"].map((v) => ({ v, l: tr(v) })) },
+    { id: "needs", type: "single", q: tr("q_needs"), help: tr("h_needs"), options: opts(GOALS, "o_") },
+    ...GOALS.map((g) => ({ id: "detail", goal: g, type: "single", q: tr("q_d_" + g), options: opts(DETAIL[g]) })),
+    { id: "budget", goal: "immobilier", type: "single", q: tr("q_budget"), help: tr("h_budget"), options: opts(BUDGET) },
+    { id: "situation", type: "single", q: tr("q_situation"), options: opts(SITUATION) },
+    { id: "horizon", type: "single", q: tr("q_horizon"), options: opts(["hz_1", "hz_2", "hz_3", "hz_4"]) },
     { id: "firstName", type: "text", q: tr("q_first"), ph: tr("ph_first"), ac: "given-name", max: 60 },
     { id: "phone", type: "tel", q: [tr("q_phone_name"), tr("q_phone")], help: tr("h_phone"), ac: "tel-national", max: 30 },
     { id: "email", type: "email", final: true, q: [tr("q_email_name"), tr("q_email")], help: tr("h_email"), ph: tr("ph_email"), ac: "email", max: 120 },
   ];
   const NEEDS_I = STEPS.findIndex((s) => s.id === "needs");
 
-  const data = { needs: [], horizon: "", firstName: "", phone: "", email: "", message: "", iso: guessIso() };
+  const data = { needs: [], detail: "", budget: "", situation: "", horizon: "", firstName: "", phone: "", email: "", message: "", iso: guessIso() };
   const tf = $("#tf"), stage = $(".tf-stage", tf), bar = $(".tf-progress span", tf);
   const btnPrev = $("[data-prev]", tf), btnNext = $("[data-next]", tf);
-  let els = [], idx = 0, built = false, done = false, opener = null, honeypot, preset = "";
-  // questions réellement posées : le projet est sauté quand le visiteur a déjà choisi son profil sur la page
-  const flow = () => STEPS.map((_, i) => i).filter((i) => !(i === NEEDS_I && preset));
+  let els = [], idx = 0, built = false, done = false, opener = null, honeypot, preset = "", presetGoal = false;
+  // questions réellement posées : l'objectif est sauté quand la carte choisie sur la page le donne déjà ;
+  // la précision et le budget dépendent de l'objectif
+  const flow = () => STEPS.map((_, i) => i).filter((i) => !(i === NEEDS_I && presetGoal) && (!STEPS[i].goal || STEPS[i].goal === data.needs[0]));
+  // Un seul objectif. S'il change, les réponses qui en dépendaient sont effacées.
+  function setGoal(g) {
+    if (data.needs[0] === g) return;
+    data.needs = g ? [g] : []; data.detail = ""; data.budget = "";
+    els.forEach((sec, i) => {
+      const st = STEPS[i]; if (!st) return;
+      if (st.goal) $$(".choice", sec).forEach((x) => x.setAttribute("aria-checked", "false"));
+      if (i === NEEDS_I) $$(".choice", sec).forEach((x) => x.setAttribute("aria-checked", String(x.dataset.v === g)));
+    });
+  }
   const profileOf = () => {
-    const cats = preset ? [preset] : [...new Set(data.needs.map((n) => NEED_PROFILE[n]).filter(Boolean))];
-    return { profile: cats.length === 1 ? cats[0] : "plusieurs", profileLabel: cats.map((c) => PROFILE_LABEL[c]).join(" + ") || "À préciser" };
+    const c = NEED_PROFILE[data.needs[0]] || preset;
+    return { profile: c || "a-preciser", profileLabel: PROFILE_LABEL[c] || "À préciser" };
   };
 
   const ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
@@ -129,7 +161,7 @@
       const sec = el("section", "step"); sec.dataset.i = i;
       const inner = el("div", "step-in"); sec.append(inner);
       const num = el("div", "q-num"); num.innerHTML = `<span>${i + 1}</span>${ARROW}`;
-      const h = el("h2", "q"); h.id = "q-" + s.id;
+      const h = el("h2", "q"); h.id = "q-" + s.id + "-" + i;
       inner.append(num, h, el("p", "q-help", s.help || ""));
 
       if (s.type === "single" || s.type === "multi") {
@@ -232,7 +264,7 @@
       $(".q", nw).textContent = qText(s);
       $(".q-num span", nw).textContent = pos + 1;
       // profil choisi sur la page : on le confirme au lieu de reposer la question
-      if (pos === 0 && preset) $(".q-help", nw).textContent = tr("noted", { profile: tr("p_" + preset) });
+      if (pos === 0 && presetGoal) $(".q-help", nw).textContent = tr("noted", { profile: tr("p_" + preset) });
       else $(".q-help", nw).textContent = s.help || "";
     }
     bar.style.width = (done ? 100 : (Math.max(pos, 0) / F.length) * 100) + "%";
@@ -257,14 +289,11 @@
 
   function pick(s, b) {
     hideErr();
-    if (s.type === "multi") {
-      const on = b.getAttribute("aria-checked") !== "true";
-      b.setAttribute("aria-checked", String(on));
-      data.needs = $$(".choice", b.parentNode).filter((x) => x.getAttribute("aria-checked") === "true").map((x) => x.dataset.v);
-      return;
+    if (s.id === "needs") setGoal(b.dataset.v);
+    else {
+      $$(".choice", b.parentNode).forEach((x) => x.setAttribute("aria-checked", String(x === b)));
+      data[s.id] = b.dataset.v;
     }
-    $$(".choice", b.parentNode).forEach((x) => x.setAttribute("aria-checked", String(x === b)));
-    data[s.id] = b.dataset.v;
     b.classList.remove("blink"); void b.offsetWidth; b.classList.add("blink");
     const at = idx;
     setTimeout(() => { if (idx === at) next(); }, reduce ? 150 : 420);
@@ -277,8 +306,7 @@
     const s = STEPS[idx]; if (!s) return true;
     const v = typeof data[s.id] === "string" ? data[s.id].trim() : data[s.id];
     switch (s.type) {
-      case "single": if (!v) return err(tr("err_choose")), false; break;
-      case "multi": if (!data.needs.length) return err(tr("err_multi")), false; break;
+      case "single": if (!(s.id === "needs" ? data.needs.length : v)) return err(tr("err_choose")), false; break;
       case "text": if (v.length < 2) return err(tr("err_first")), false; break;
       case "tel": { const r = checkPhone(data.iso, v); if (!r.ok) return err(r.err), false; data.phoneIntl = r.phone; break; }
       case "email": if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) return err(tr("err_email")), false; break;
@@ -313,15 +341,19 @@
     const notes = [
       `Tag : ${tag}`,
       "Demande d'accompagnement (site startindubai.com)",
+      p.needsLabels.length ? `Objectif : ${p.needsLabels.join(", ")}` : null,
+      p.detail ? `Précision : ${p.detail}` : null,
+      p.budget ? `Budget : ${p.budget}` : null,
+      p.situation ? `Situation : ${p.situation}` : null,
+      p.horizon ? `Horizon : ${p.horizon}` : null,
       p.emailVerified ? "E-mail vérifié par code" : "E-mail non vérifié au moment de la demande (code envoyé ensuite)",
       p.country ? `Pays : ${p.country}` : null,
       p.siteLang && p.siteLang !== "fr" ? `Langue du site : ${p.siteLang}` : null,
-      p.horizon ? `Horizon : ${p.horizon}` : null,
       p.message ? `Message : ${p.message}` : null,
     ].filter(Boolean).join(" · ");
     return {
       name: p.firstName, email: p.email, phone: p.phone,
-      interest: [tag, p.profileLabel, p.needsLabels.join(", ")].filter(Boolean).join(" · ").slice(0, 500),
+      interest: [tag, p.profileLabel, p.needsLabels.join(", "), p.detail, p.budget].filter(Boolean).join(" · ").slice(0, 500),
       notes: notes.slice(0, 2000),
       source: crm.source || "start-in-dubai",
       language: p.siteLang || "fr",
@@ -367,7 +399,7 @@
   function sendBrevo(p) {
     try {
       fetch("/api/lead", { method: "POST", headers: { "content-type": "application/json" }, keepalive: true,
-        body: JSON.stringify({ name: p.firstName, email: p.email, phone: p.phone, lang: p.siteLang, project: [p.profileLabel, (p.needsLabels || []).join(", ")].filter(Boolean).join(" · "),
+        body: JSON.stringify({ name: p.firstName, email: p.email, phone: p.phone, lang: p.siteLang, project: [p.profileLabel, (p.needsLabels || []).join(", "), p.detail, p.budget].filter(Boolean).join(" · "),
           when: p.horizon || "", source: p.source || "start-in-dubai", page: location.pathname, proof: p.emailProof || "" }) }).catch(() => {});
     } catch { /* jamais bloquant */ }
   }
@@ -397,6 +429,7 @@
       profile, profileLabel, profileFromPage: !!preset,
       needs: data.needs, needsLabels: data.needs.map((n) => FR[n]), siteLang: LANG,
       country: data.iso === "OTHER" ? "Autre pays (" + (data.phoneIntl || "").slice(0, 4) + ")" : regionName(data.iso, "fr"),
+      detail: FR[data.detail] || "", budget: FR[data.budget] || "", situation: FR[data.situation] || "",
       horizon: FR[data.horizon] || data.horizon, message: data.message.trim(), consent: true, emailVerified: false,
       source: (C.crm && C.crm.source) || "start-in-dubai", tag: (C.crm && C.crm.tag) || "Start in Dubai", page: location.href.split("#")[0], referrer: document.referrer || "",
       utm: Object.fromEntries([...q.entries()].filter(([k]) => k.startsWith("utm_"))),
@@ -447,11 +480,11 @@
     // carte « Vous êtes… » : le profil est choisi, on ne repose pas la question du projet
     const p = opener && opener.dataset && opener.dataset.profile;
     let start = idx;
-    if (p && PRESET_NEEDS[p] && !done) {
-      preset = p; data.needs = [...PRESET_NEEDS[p]];
-      $$(".choice", els[NEEDS_I]).forEach((x) => x.setAttribute("aria-checked", String(data.needs.includes(x.dataset.v))));
-      if (idx === NEEDS_I) start = flow()[0];   // show() éteint proprement l'écran précédent
+    if (p && PROFILE_LABEL[p] && !done) {
+      preset = p; presetGoal = !!PRESET_GOAL[p];
+      if (presetGoal) setGoal(PRESET_GOAL[p]);
     }
+    if (!done && !flow().includes(start)) start = flow()[0];   // show() éteint proprement l'écran précédent
     show(done ? STEPS.length : start, true);
   }
   function close() {
