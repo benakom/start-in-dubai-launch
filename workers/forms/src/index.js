@@ -79,6 +79,8 @@ const OTP = {
   nl: { s: "Uw code van Start in Dubai: {c}", h: "Uw verificatiecode", p: "Voer deze code in op startindubai.com om uw e-mailadres te bevestigen.", v: "De code is 10 minuten geldig.", i: "Hebt u dit niet aangevraagd? Dan kunt u deze e-mail negeren." },
   it: { s: "Il Suo codice Start in Dubai: {c}", h: "Il Suo codice di verifica", p: "Inserisca questo codice su startindubai.com per confermare il Suo indirizzo email.", v: "È valido per 10 minuti.", i: "Se non ha richiesto questo codice, ignori pure questa email." },
 };
+// 29/11/2026 : mention présente dans toutes nos communications
+const NOT_RECRUIT = {"fr": "Start in Dubai n'est pas une agence de recrutement et ne propose aucune offre d'emploi. Nos services s'adressent aux investisseurs, aux entrepreneurs et aux familles : démarches administratives et accompagnement pour s'installer et installer leur activité à Dubaï et aux Émirats arabes unis.", "en": "Start in Dubai is not a recruitment agency and does not offer jobs. Our services are for investors, entrepreneurs and families: administrative procedures and hands-on support to settle in and set up their business in Dubai and the United Arab Emirates.", "ar": "Start in Dubai ليست وكالة توظيف ولا تقدّم عروض عمل. خدماتنا موجّهة إلى المستثمرين ورواد الأعمال والعائلات: الإجراءات الإدارية والمرافقة للاستقرار وتأسيس أعمالهم في دبي والإمارات العربية المتحدة.", "es": "Start in Dubai no es una agencia de contratación y no ofrece ofertas de empleo. Nuestros servicios se dirigen a inversores, emprendedores y familias: trámites administrativos y acompañamiento para instalarse y establecer su negocio en Dubái y en los Emiratos Árabes Unidos.", "nl": "Start in Dubai is geen wervingsbureau en biedt geen vacatures aan. Onze diensten zijn bedoeld voor investeerders, ondernemers en gezinnen: administratieve formaliteiten en begeleiding om zich te vestigen en hun bedrijf op te zetten in Dubai en de Verenigde Arabische Emiraten.", "it": "Start in Dubai non è un'agenzia di reclutamento e non propone offerte di lavoro. I nostri servizi si rivolgono a investitori, imprenditori e famiglie: pratiche amministrative e accompagnamento per trasferirsi e avviare la propria attività a Dubai e negli Emirati Arabi Uniti."};
 const ADDRESS = "1104 Goldcrest Executive, Al Thanyah Fifth, Jumeirah Lakes Towers (JLT), Dubai";
 
 function otpHtml(lang, code) {
@@ -97,7 +99,7 @@ function otpHtml(lang, code) {
 <tr><td style="padding:14px 30px 26px;font-family:Arial,Helvetica,sans-serif;text-align:${al}">
 <p style="margin:0 0 8px;font-size:14px;line-height:1.5;color:#333333;font-weight:700">${t.v}</p>
 <p style="margin:0;font-size:13px;line-height:1.5;color:#666666">${t.i}</p></td></tr>
-<tr><td style="padding:14px 30px 22px;border-top:1px solid #eeeeee;font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;text-align:${al}">Start in Dubai · ${ADDRESS}</td></tr>
+<tr><td style="padding:14px 30px 22px;border-top:1px solid #eeeeee;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.5;color:#888888;text-align:${al}"><p style="margin:0 0 6px">${NOT_RECRUIT[lang]}</p>Start in Dubai · ${ADDRESS}</td></tr>
 </table></td></tr></table></body></html>`;
 }
 
