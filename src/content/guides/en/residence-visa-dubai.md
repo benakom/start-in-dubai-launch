@@ -3,7 +3,7 @@ title: "Residence Visa Dubai: Types, Emirates ID, Duration, Renewal"
 description: "Residence visa Dubai: employment, investor, freelance, property owner, retirement, family. Emirates ID, medical test, duration, renewal and the 6-month rule."
 h1: "Residence visa in Dubai: all visa types, the Emirates ID and the rules to know"
 keyword: "residence visa dubai"
-secondary: ["dubai investor visa", "uae residency", "emirates id", "dubai residence permit", "dubai visa types"]
+secondary: ["uae residency", "emirates id", "dubai residence permit", "dubai visa types"]
 cluster: visas
 updated: 2026-11-27
 intro: "To live in Dubai, you need a residence visa, obtained through a job, a company, freelance activity, a property, retirement or sponsorship by a relative. Sponsored visas generally last 1 to 3 years, visas without a sponsor (Green Visa, Golden Visa) 5 or 10 years. The visa comes with a medical test and the Emirates ID, the resident card, and it is cancelled if you stay more than 180 consecutive days outside the country, with some exceptions."
@@ -74,7 +74,7 @@ This is the simplest route if you have a job offer. The employer obtains the wor
 
 ### Investor or partner visa through a company
 
-This is what is commonly called the **Dubai investor visa**. You set up a company (on the mainland or in a free zone), you are a partner in it, and the company issues your visa. The number of possible visas depends on the licence and often on the office area rented. It is the route most used by entrepreneurs. Everything is explained in our guide to [company formation in Dubai](/en/company-formation-dubai/), where the choice between mainland and free zone is detailed.
+This is what is commonly called the **Dubai investor visa**. You set up a company (on the mainland or in a free zone), you are a partner in it, and the company issues your visa. The number of possible visas depends on the licence and often on the office area rented. It is the route most used by entrepreneurs. Everything is explained in our guide to [company formation in Dubai](/en/company-formation-dubai/), where the choice between mainland and free zone is detailed. The three investor routes (partner visa, Green Visa with a paid share of at least AED 1 million, Golden Visa from AED 2 million) are compared in our guide to the [investor visa in Dubai](/en/investor-visa-dubai/).
 
 ### Green Visa (5 years, no sponsor)
 

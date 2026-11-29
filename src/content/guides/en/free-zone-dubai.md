@@ -163,6 +163,8 @@ In plain terms: a consulting company in a free zone that mainly invoices mainlan
 
 ## Go further
 
+- [Setting up a company in Dubai remotely: what you can do online and what needs a trip](/en/set-up-company-dubai-remotely/)
+- [Investor visa in Dubai: partner visa, Green Visa or Golden Visa](/en/investor-visa-dubai/)
 - [Qualifying free zone person: when a Dubai free zone company really pays 0% tax](/en/blog/free-zone-corporate-tax-qfzp/)
 - [Business setup in Dubai for Algerians: what to check in 2026](/en/business-setup-dubai-for-algerians/)
 - [Company setup in Dubai for French citizens: the French side of the file](/en/business-setup-dubai-for-french-citizens/)

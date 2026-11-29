@@ -24,5 +24,7 @@
   "visa-etudiant-dubai": { "en": "student-visa-dubai", "es": "visado-de-estudiante-dubai", "nl": "studentenvisum-dubai", "it": "visto-per-studenti-dubai", "ar": "تأشيرة-الطالب-في-دبي" },
   "visa-residence-dubai": { "en": "residence-visa-dubai", "es": "visado-de-residencia-dubai", "nl": "verblijfsvisum-dubai", "it": "visto-di-residenza-dubai", "ar": "تأشيرة-الإقامة-في-دبي" },
   "vivre-a-dubai": { "en": "living-in-dubai", "es": "vivir-en-dubai", "nl": "wonen-in-dubai", "it": "vivere-a-dubai", "ar": "العيش-في-دبي" },
-  "zone-franche-dubai": { "en": "free-zone-dubai", "es": "zona-franca-dubai", "nl": "vrije-zone-dubai", "it": "zona-franca-dubai", "ar": "المنطقة-الحرة-في-دبي" }
+  "zone-franche-dubai": { "en": "free-zone-dubai", "es": "zona-franca-dubai", "nl": "vrije-zone-dubai", "it": "zona-franca-dubai", "ar": "المنطقة-الحرة-في-دبي" },
+  "visa-investisseur-dubai": { "en": "investor-visa-dubai" },
+  "creer-sa-societe-a-dubai-a-distance": { "en": "set-up-company-dubai-remotely" }
 }

@@ -193,6 +193,8 @@ Vous pouvez lancer la création depuis Casablanca, Paris, Bruxelles, Montréal o
 - le rendez-vous à la banque, que la plupart des banques demandent en personne ;
 - la visite des bureaux si vous louez un vrai local.
 
+Notre guide pour [créer sa société à Dubaï à distance](/creer-sa-societe-a-dubai-a-distance/) reprend chaque étape, indique si elle se fait depuis l'étranger et cite la source officielle.
+
 Si votre projet est aussi de vous installer, lisez aussi notre guide pour s’installer à Dubaï : logement, écoles et vie quotidienne s’organisent en parallèle de la société.
 
 Start in Dubai accompagne ce parcours de A à Z (société, compte bancaire, visas, logement, écoles), avec un seul interlocuteur, dans votre langue (arabe, français, anglais, espagnol, néerlandais, italien). [Demandez un premier échange gratuit](/#inscription).

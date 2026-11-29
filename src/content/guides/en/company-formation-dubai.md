@@ -157,7 +157,7 @@ A mainland or free zone company can sponsor:
 
 The quota depends mainly on the office area or the package chosen in a free zone. A flexi-desk generally gives the right to few visas, a private office to more. If you plan to hire, say so from the quote stage.
 
-The visa opens the way to the Emirates ID, a personal bank account and a lease in your name. Everything is detailed in our guide to the [residence visa in Dubai](/en/residence-visa-dubai/). Entrepreneurs who meet certain conditions can also aim for a long-term visa, whose duration (5 or 10 years) depends on the category and the authority that issues it: see our guide to the [Golden Visa in Dubai](/en/golden-visa-dubai/).
+The visa opens the way to the Emirates ID, a personal bank account and a lease in your name. Everything is detailed in our guide to the [residence visa in Dubai](/en/residence-visa-dubai/), and the partner visa, Green Visa and Golden Visa are compared in our [investor visa guide](/en/investor-visa-dubai/). Entrepreneurs who meet certain conditions can also aim for a long-term visa, whose duration (5 or 10 years) depends on the category and the authority that issues it: see our guide to the [Golden Visa in Dubai](/en/golden-visa-dubai/).
 
 ## Opening the company bank account
 
@@ -191,6 +191,8 @@ You can start the formation from London, Paris, Brussels, Montreal or Casablanca
 - the medical test and the Emirates ID fingerprints;
 - the bank appointment, which most banks require in person;
 - visiting the offices if you rent real premises.
+
+Our guide to [setting up a company in Dubai remotely](/en/set-up-company-dubai-remotely/) lists each step, says whether it can be done from abroad and gives the official source.
 
 If your project is also to move there, read our guide to [moving to Dubai](/en/moving-to-dubai/) as well: housing, schools and daily life are organised in parallel with the company.
 

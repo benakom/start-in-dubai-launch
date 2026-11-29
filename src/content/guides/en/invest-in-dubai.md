@@ -3,7 +3,7 @@ title: "Invest in Dubai: Business, Residency and Golden Visa"
 description: "How to invest in Dubai in the broad sense: start or buy a business, move as an investor, Golden Visa, benefits, risks and a method from abroad."
 h1: "Investing in Dubai: the options, the advantages and the risks"
 keyword: "invest in dubai"
-secondary: ["how to invest in dubai", "investing in the uae", "invest in dubai as a foreigner", "dubai investor visa"]
+secondary: ["how to invest in dubai", "investing in the uae", "invest in dubai as a foreigner", "investing in dubai as a non resident"]
 cluster: investir
 updated: 2026-11-27
 intro: "Investing in Dubai is not just about property: you can start or buy a business, move as an investor with a visa linked to your company, or aim for long-term residence such as the Golden Visa. The advantages are real (moderate taxation, 100% foreign ownership in most activities, an open market), but so are the risks: strong competition, high fixed costs and strict banking compliance."
@@ -94,7 +94,7 @@ Use a local lawyer and auditor. A share transfer is formalised with the authorit
 
 ### The investor or partner visa
 
-The founder or partner of a company generally obtains a residence visa through it. This is the most common route for entrepreneurs. See our guide to the [residence visa in Dubai](/en/residence-visa-dubai/).
+The founder or partner of a company generally obtains a residence visa through it. This is the most common route for entrepreneurs. See our guide to the [residence visa in Dubai](/en/residence-visa-dubai/), and our comparison of the [partner visa, Green Visa and Golden Visa for investors](/en/investor-visa-dubai/).
 
 ### The Green Visa
 

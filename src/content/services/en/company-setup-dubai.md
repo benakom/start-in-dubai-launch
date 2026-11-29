@@ -103,6 +103,8 @@ The exact list depends on the jurisdiction, but you will generally be asked for:
 
 We send you the list adapted to your file and check every document before submission.
 
+Still living abroad? Our guide to [setting up a company in Dubai remotely](/en/set-up-company-dubai-remotely/) shows which steps are done online and which need a trip, and our [investor visa guide](/en/investor-visa-dubai/) compares the residence routes open to company partners.
+
 ## Why one point of contact
 
 Setting up a company in Dubai is not one procedure but a chain: licence, premises, visa, Emirates ID, bank, taxes, then often family, housing and school. When each link is handled by a different provider, files contradict each other and delays grow. With Start in Dubai, one person follows everything, in your language (English, Arabic, French, Spanish, Dutch or Italian). We can also handle [the opening of your bank accounts](/en/services/bank-account-opening-dubai/) and your family's relocation.

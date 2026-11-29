@@ -127,7 +127,7 @@ A resident manager with an Emirates ID can solve the "who is in the UAE" questio
 
 ### 3. Apply remotely or with a visit
 
-Some banks and some digital banks accept remote onboarding for specific profiles, others want you in a branch. Check the up-to-date list with each bank. Digital banks licensed by the Central Bank may have fewer branches but are not necessarily easier on complex files.
+Some banks and some digital banks accept remote onboarding for specific profiles, others want you in a branch. Check the up-to-date list with each bank. Digital banks licensed by the Central Bank may have fewer branches but are not necessarily easier on complex files. If you are still abroad, plan the bank meeting in the same trip as your medical test and biometrics: our guide to [setting up a company in Dubai remotely](/en/set-up-company-dubai-remotely/) shows which steps need a visit.
 
 ### 4. Use a foreign multi-currency account in the meantime
 
