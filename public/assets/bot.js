@@ -18,7 +18,7 @@
       p: ["Créer ma société", "Visa et résidence", "M'installer en famille", "Études", "Compte bancaire", "Autre projet"],
       q2: "C'est pour quand ?", w: ["Dans le mois", "D'ici 3 mois", "Dans 3 à 6 mois", "Je me renseigne"],
       q3: "Parfait. Laissez vos coordonnées : un conseiller de l'équipe vous contacte.",
-      name: "Prénom", phone: "WhatsApp ou téléphone, avec l'indicatif", php: "+33 6 12 34 56 78", email: "E-mail (facultatif)", send: "Être contacté",
+      name: "Prénom", phone: "WhatsApp ou téléphone, avec l'indicatif", php: "+33 6 12 34 56 78", email: "E-mail (un code de confirmation vous sera envoyé)", send: "Être contacté",
       consent: "En envoyant, vous acceptez d'être recontacté au sujet de votre projet.", privacy: "Confidentialité",
       eName: "Indiquez votre prénom.", ePhone: "Indiquez le numéro avec l'indicatif du pays, par exemple +33 6 12 34 56 78.", eEmail: "Cette adresse e-mail n'est pas valide.", eSend: "L'envoi n'a pas abouti. Réessayez dans un instant.",
       sending: "Envoi…", done: "Merci {n} ! C'est bien reçu. Un membre de l'équipe Start in Dubai va vous contacter très prochainement, sur WhatsApp ou par téléphone.",
@@ -28,7 +28,7 @@
       p: ["Set up my company", "Visa and residency", "Move with my family", "Studies", "Bank account", "Something else"],
       q2: "When are you planning it?", w: ["Within a month", "Within 3 months", "In 3 to 6 months", "Just exploring"],
       q3: "Great. Leave your details and an adviser from our team will contact you.",
-      name: "First name", phone: "WhatsApp or phone, with country code", php: "+44 7700 900123", email: "Email (optional)", send: "Get contacted",
+      name: "First name", phone: "WhatsApp or phone, with country code", php: "+44 7700 900123", email: "Email (we will send you a confirmation code)", send: "Get contacted",
       consent: "By sending, you agree to be contacted about your project.", privacy: "Privacy",
       eName: "Please enter your first name.", ePhone: "Please enter the number with its country code, e.g. +44 7700 900123.", eEmail: "This email address is not valid.", eSend: "Sending failed. Please try again in a moment.",
       sending: "Sending…", done: "Thank you {n}! We've got it. A member of the Start in Dubai team will contact you very soon, on WhatsApp or by phone.",
@@ -38,7 +38,7 @@
       p: ["تأسيس شركتي", "التأشيرة والإقامة", "الانتقال مع عائلتي", "الدراسة", "حساب بنكي", "مشروع آخر"],
       q2: "متى تخطط لذلك؟", w: ["خلال شهر", "خلال 3 أشهر", "بعد 3 إلى 6 أشهر", "أجمع المعلومات فقط"],
       q3: "ممتاز. اترك بياناتك وسيتواصل معك أحد مستشاري فريقنا.",
-      name: "الاسم الأول", phone: "واتساب أو هاتف، مع رمز الدولة", php: "+971 50 123 4567", email: "البريد الإلكتروني (اختياري)", send: "تواصلوا معي",
+      name: "الاسم الأول", phone: "واتساب أو هاتف، مع رمز الدولة", php: "+971 50 123 4567", email: "البريد الإلكتروني (سنرسل إليكم رمز تأكيد)", send: "تواصلوا معي",
       consent: "بالإرسال، توافق على أن نتواصل معك بشأن مشروعك.", privacy: "الخصوصية",
       eName: "يرجى كتابة اسمك الأول.", ePhone: "يرجى كتابة الرقم مع رمز الدولة، مثل ‎+971 50 123 4567.", eEmail: "عنوان البريد الإلكتروني غير صالح.", eSend: "تعذّر الإرسال. حاول مرة أخرى بعد قليل.",
       sending: "جارٍ الإرسال…", done: "شكرًا {n}! وصلنا طلبك. سيتواصل معك أحد أعضاء فريق Start in Dubai قريبًا جدًا عبر واتساب أو الهاتف.",
@@ -48,7 +48,7 @@
       p: ["Crear mi empresa", "Visado y residencia", "Mudarme con mi familia", "Estudios", "Cuenta bancaria", "Otro proyecto"],
       q2: "¿Para cuándo?", w: ["En el próximo mes", "En los próximos 3 meses", "En 3 a 6 meses", "Solo me informo"],
       q3: "Perfecto. Déjenos sus datos y un asesor del equipo le contactará.",
-      name: "Nombre", phone: "WhatsApp o teléfono, con prefijo", php: "+34 612 34 56 78", email: "Email (opcional)", send: "Quiero que me contacten",
+      name: "Nombre", phone: "WhatsApp o teléfono, con prefijo", php: "+34 612 34 56 78", email: "Email (le enviaremos un código de confirmación)", send: "Quiero que me contacten",
       consent: "Al enviar, acepta que le contactemos sobre su proyecto.", privacy: "Privacidad",
       eName: "Indique su nombre.", ePhone: "Indique el número con el prefijo del país, por ejemplo +34 612 34 56 78.", eEmail: "Este email no es válido.", eSend: "No se pudo enviar. Inténtelo de nuevo en un momento.",
       sending: "Enviando…", done: "¡Gracias, {n}! Lo hemos recibido. Un miembro del equipo Start in Dubai le contactará muy pronto por WhatsApp o por teléfono.",
@@ -58,7 +58,7 @@
       p: ["Mijn bedrijf oprichten", "Visum en verblijf", "Verhuizen met mijn gezin", "Studeren", "Bankrekening", "Iets anders"],
       q2: "Wanneer wilt u starten?", w: ["Binnen een maand", "Binnen 3 maanden", "Over 3 tot 6 maanden", "Ik oriënteer me"],
       q3: "Prima. Laat uw gegevens achter, dan neemt een adviseur van ons team contact met u op.",
-      name: "Voornaam", phone: "WhatsApp of telefoon, met landcode", php: "+31 6 12345678", email: "E-mail (optioneel)", send: "Neem contact met mij op",
+      name: "Voornaam", phone: "WhatsApp of telefoon, met landcode", php: "+31 6 12345678", email: "E-mail (u ontvangt een bevestigingscode)", send: "Neem contact met mij op",
       consent: "Door te verzenden gaat u ermee akkoord dat wij contact met u opnemen over uw project.", privacy: "Privacy",
       eName: "Vul uw voornaam in.", ePhone: "Vul het nummer in met de landcode, bijvoorbeeld +31 6 12345678.", eEmail: "Dit e-mailadres is ongeldig.", eSend: "Verzenden is mislukt. Probeer het zo opnieuw.",
       sending: "Verzenden…", done: "Bedankt, {n}! We hebben het ontvangen. Iemand van het Start in Dubai-team neemt heel snel contact met u op via WhatsApp of telefoon.",
@@ -68,7 +68,7 @@
       p: ["Aprire la mia società", "Visto e residenza", "Trasferirmi con la famiglia", "Studi", "Conto bancario", "Altro progetto"],
       q2: "Per quando?", w: ["Entro un mese", "Entro 3 mesi", "Tra 3 e 6 mesi", "Mi sto informando"],
       q3: "Perfetto. Lasci i Suoi dati e un consulente del team La contatterà.",
-      name: "Nome", phone: "WhatsApp o telefono, con prefisso", php: "+39 312 345 6789", email: "Email (facoltativa)", send: "Voglio essere contattato",
+      name: "Nome", phone: "WhatsApp o telefono, con prefisso", php: "+39 312 345 6789", email: "Email (Le invieremo un codice di conferma)", send: "Voglio essere contattato",
       consent: "Inviando, accetta di essere ricontattato per il Suo progetto.", privacy: "Privacy",
       eName: "Inserisca il Suo nome.", ePhone: "Inserisca il numero con il prefisso internazionale, ad esempio +39 312 345 6789.", eEmail: "Questa email non è valida.", eSend: "Invio non riuscito. Riprovi tra un attimo.",
       sending: "Invio…", done: "Grazie, {n}! Abbiamo ricevuto la Sua richiesta. Un membro del team Start in Dubai La contatterà molto presto su WhatsApp o per telefono.",
@@ -232,7 +232,7 @@ body:has(.sticky.is-on) .sb{bottom:calc(92px + env(safe-area-inset-bottom))}
     const f = el("form", "sb-form"); f.noValidate = true;
     const [l1, iName] = field(t.name, "text", "given-name", { autocomplete: "given-name", maxLength: 60, required: true });
     const [l2, iPhone] = field(t.phone, "tel", "tel", { autocomplete: "tel", inputMode: "tel", placeholder: t.php, maxLength: 24, required: true });
-    const [l3, iMail] = field(t.email, "email", "email", { autocomplete: "email", maxLength: 120 });
+    const [l3, iMail] = field(t.email, "email", "email", { autocomplete: "email", maxLength: 120, required: true });
     const hp = el("input", "sb-hp"); hp.name = "website"; hp.tabIndex = -1; hp.autocomplete = "off"; hp.setAttribute("aria-hidden", "true");
     const nl = el("label", "sb-news"); const cb = el("input"); cb.type = "checkbox"; cb.name = "news"; nl.append(cb, document.createTextNode(" " + t.news));
     const err = el("p", "sb-err"); err.setAttribute("role", "alert");
@@ -254,36 +254,32 @@ body:has(.sticky.is-on) .sb{bottom:calc(92px + env(safe-area-inset-bottom))}
       const intl = raw.startsWith("+") || raw.startsWith("00");
       if (name.length < 2) { err.textContent = t.eName; iName.focus(); return; }
       if (!intl || d.length < 8 || d.length > 15) { err.textContent = t.ePhone; iPhone.focus(); return; }
-      if (mail && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(mail)) { err.textContent = t.eEmail; iMail.focus(); return; }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(mail)) { err.textContent = t.eEmail; iMail.focus(); return; }
       if (hp.value) { done(name, f); return; }
       const lead = { name, phone: "+" + d, email: mail, news: cb.checked };
-      // numéro d'abord : la demande part tout de suite dans Oleadoo ; le code confirme ensuite l'e-mail
-      if (f.dataset.sentFor !== mail) {
-        send.disabled = true; send.textContent = t.sending;
-        try {
-          await sendLead({ ...lead, proof: null });
-          window.gtag?.("event", "generate_lead", { lead_source: "bot", project: FR.p[state.project] });
-          window.fbq?.("track", "Lead", { content_name: TAG });
-          store.set("sid_bot_lead", { name, at: new Date().toISOString() });
-          f.dataset.sentFor = mail;
-        } catch (ex) {
-          console.error("[Start in Dubai] bot :", ex);
-          err.textContent = t.eSend;
-          send.disabled = false; send.textContent = t.send;
-          return;
-        }
-      }
-      if (!mail) { done(name, f); return; }
+      // le lead ne compte (Oleadoo, Brevo, pixel Meta) qu'une fois l'e-mail validé par le code
       f.hidden = true;
       const host = el("div", "sv-host"); body.append(host); down();
+      const back = () => { host.remove(); f.hidden = false; send.disabled = false; send.textContent = t.send; down(); };
       try {
         const v = await getVerify();
         v.mount(host, { email: mail, lang: LANG, theme: "compact",
-          onVerified: (proof) => { host.remove(); toBrevo({ ...lead, proof }); done(name, f); },
-          onSkip: () => { host.remove(); done(name, f); },
-          onBack: () => { host.remove(); f.hidden = false; send.disabled = false; send.textContent = t.send; iMail.focus(); down(); } });
+          onVerified: async (proof) => {
+            host.remove();
+            try {
+              await sendLead({ ...lead, proof });
+              window.gtag?.("event", "generate_lead", { lead_source: "bot", project: FR.p[state.project] });
+              window.fbq?.("track", "Lead", { content_name: TAG });
+              store.set("sid_bot_lead", { name, at: new Date().toISOString() });
+              done(name, f);
+            } catch (ex) {
+              console.error("[Start in Dubai] bot :", ex);
+              f.hidden = false; err.textContent = t.eSend; send.disabled = false; send.textContent = t.send;
+            }
+          },
+          onBack: () => { back(); iMail.focus(); } });
         setTimeout(down, 80);
-      } catch (ex) { host.remove(); done(name, f); }
+      } catch (ex) { back(); err.textContent = t.eSend; }
     });
   }
 
@@ -316,7 +312,7 @@ body:has(.sticky.is-on) .sb{bottom:calc(92px + env(safe-area-inset-bottom))}
       phone: p.phone,
       interest: [TAG, project, when].filter(Boolean).join(" · ").slice(0, 500),
       notes: [`Tag : ${TAG}`, "Assistant du site startindubai.com", project && `Projet : ${project}`, when && `Échéance : ${when}`,
-        `Langue du site : ${LANG}`, `Page : ${location.pathname}`, p.email ? "E-mail non vérifié au moment de la demande (code envoyé ensuite)" : null].filter(Boolean).join(" · ").slice(0, 2000),
+        `Langue du site : ${LANG}`, `Page : ${location.pathname}`, p.proof ? "E-mail vérifié par code" : null].filter(Boolean).join(" · ").slice(0, 2000),
       source: SOURCE,
       language: LANG,
       utm_source: q.get("utm_source"), utm_medium: q.get("utm_medium"), utm_campaign: q.get("utm_campaign"),

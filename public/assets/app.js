@@ -327,8 +327,7 @@
     try {
       const v = await getVerify();
       v.mount(host, { email, lang: LANG, theme: "light",
-        onVerified: (proof) => { clearVerify(step); if (data.payload) sendBrevo({ ...data.payload, email, emailProof: proof }); finish(); },
-        onSkip: () => { clearVerify(step); finish(); },
+        onVerified: (proof) => { clearVerify(step); sendVerified(proof); },
         onBack: () => { clearVerify(step); $("input[name=email]", step)?.focus(); } });
     } catch { clearVerify(step); err(tr("err_send")); }
   }
@@ -346,7 +345,7 @@
       p.budget ? `Budget : ${p.budget}` : null,
       p.situation ? `Situation : ${p.situation}` : null,
       p.horizon ? `Horizon : ${p.horizon}` : null,
-      p.emailVerified ? "E-mail vérifié par code" : "E-mail non vérifié au moment de la demande (code envoyé ensuite)",
+      p.emailVerified ? "E-mail vérifié par code" : null,
       p.country ? `Pays : ${p.country}` : null,
       p.siteLang && p.siteLang !== "fr" ? `Langue du site : ${p.siteLang}` : null,
       p.message ? `Message : ${p.message}` : null,
@@ -420,8 +419,6 @@
     const ok = $(".ok", els[idx]);
     if (honeypot && honeypot.value) { finish(); return; }
     const mail = data.email.trim().toLowerCase();
-    // lead déjà envoyé pour cette adresse : on repasse seulement par le code
-    if (data.leadSentFor === mail) { startVerify(mail); return; }
     const q = new URLSearchParams(location.search);
     const { profile, profileLabel } = profileOf();
     const payload = {
@@ -435,18 +432,24 @@
       utm: Object.fromEntries([...q.entries()].filter(([k]) => k.startsWith("utm_"))),
       language: navigator.language || "", launchDate: LAUNCH_ISO, submittedAt: new Date().toISOString(),
     };
-    ok.disabled = true; ok.textContent = tr("sending");
+    // le lead ne compte (Oleadoo, Brevo, pixel Meta) qu'une fois l'e-mail validé par le code
+    data.payload = payload;
+    startVerify(mail);
+  }
+
+  async function sendVerified(proof) {
+    const payload = { ...data.payload, emailVerified: true, emailProof: proof };
+    const ok = $(".ok", els[idx]);
+    if (ok) { ok.disabled = true; ok.textContent = tr("sending"); }
     try {
       await send(payload);
-      window.gtag?.("event", "generate_lead", { lead_source: "countdown", profile });
+      window.gtag?.("event", "generate_lead", { lead_source: "form", profile: payload.profile });
       window.fbq?.("track", "Lead");
       store.set("sid_lead_v1", { firstName: payload.firstName, at: payload.submittedAt });
-      data.leadSentFor = mail; data.payload = payload;
-      // numéro d'abord : la demande est enregistrée ; le code confirme ensuite l'e-mail (séquences Brevo)
-      startVerify(mail);
+      finish();
     } catch (e) {
       err(tr("err_send"));
-    } finally { ok.disabled = false; ok.textContent = tr("send"); }
+    } finally { if (ok) { ok.disabled = false; ok.textContent = tr("send"); } }
   }
 
   function finish() {

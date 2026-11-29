@@ -15,6 +15,7 @@ import Faq from "./blocks/Faq.astro";
 import Cards from "./blocks/Cards.astro";
 import FinalCta from "./blocks/FinalCta.astro";
 import { UI, CLUSTER_IMG } from "../data/ui";
+import { LANDING } from "../lib/site";
 import { AUTHOR } from "../data/site";
 import { allGuides, entries, langOf, keyOf, entryPath, homePath, guidesPath, hubPath, translations, entryTranslations, alternates, abs, readingMinutes, SITE_URL } from "../lib/site";
 
@@ -84,6 +85,7 @@ const jsonld = [
           </figure>
         )}
         <Essentials lang={lang} items={d.essentials} />
+        {d.cluster === "travail" && <aside class="svc-note"><b>{LANDING[lang].c19}</b> {LANDING[lang].c20}</aside>}
         <Toc lang={lang} items={toc} />
         <div class="prose"><Content /></div>
         <MidCta lang={lang} />
