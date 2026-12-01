@@ -60,7 +60,7 @@ Le compte bancaire est souvent l’étape où les projets à Dubaï s’arrêten
 - aux **créateurs de société** qui ont leur licence mais pas encore de compte professionnel ;
 - aux **nouveaux résidents** qui veulent ouvrir rapidement leur compte personnel pour le bail, le salaire et la vie courante ;
 - aux **non-résidents** qui souhaitent un compte aux Émirats et veulent savoir ce qui est réaliste ;
-- aux **dirigeants** dont la demande a déjà été refusée et qui veulent comprendre pourquoi.
+- aux **dirigeants** dont la demande a déjà été refusée et qui veulent comprendre pourquoi (voir notre article sur le [refus de compte bancaire à Dubaï](/blog/refus-compte-bancaire-dubai/)).
 
 ## Ce que comprend notre aide à l’ouverture de compte
 

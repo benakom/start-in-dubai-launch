@@ -5,7 +5,7 @@ h1: "Ouvrir un compte bancaire à Dubaï : compte personnel, compte professionne
 keyword: "ouvrir un compte bancaire à dubai"
 secondary: ["banque dubai", "banque à dubai", "compte bancaire non résident", "ouvrir un compte en banque à dubai", "compte professionnel dubai"]
 cluster: argent
-updated: 2026-11-27
+updated: 2026-12-01
 intro: "On peut ouvrir un compte bancaire à Dubaï en tant que résident, avec son Emirates ID et son visa, en général en quelques heures à quelques jours. Sans résidence, certaines banques proposent des comptes pour non-résidents, plus limités et plus exigeants en justificatifs. Le compte professionnel d'une société est plus long à obtenir, car la banque vérifie l'activité, les associés et l'origine des fonds."
 essentials:
   - "Un résident peut ouvrir un compte avec son Emirates ID et son visa : u.ae indique une approbation en général de quelques heures à quelques jours, selon la banque."
@@ -169,7 +169,7 @@ Les refus ne sont pas toujours motivés, mais les causes reviennent souvent :
 5. **Dossier incohérent** : activité de la licence différente du business plan, signatures ou adresses qui ne concordent pas.
 6. **Documents incomplets ou expirés** : Emirates ID, licence ou passeport arrivant à expiration.
 
-Un refus n'est pas définitif : une autre banque peut accepter un dossier mieux présenté. Mais multiplier les demandes avec le même dossier fragile fait perdre du temps.
+Un refus n'est pas définitif : une autre banque peut accepter un dossier mieux présenté. Mais multiplier les demandes avec le même dossier fragile fait perdre du temps. Ce que la banque doit vous dire, comment demander la raison par écrit et comment redéposer : tout est dans notre article sur le [refus de compte bancaire à Dubaï](/blog/refus-compte-bancaire-dubai/).
 
 ## Checklist pour ouvrir votre compte sans blocage
 

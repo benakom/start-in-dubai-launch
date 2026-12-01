@@ -5,7 +5,7 @@ h1: "Création de société à Dubaï : le guide complet, étape par étape"
 keyword: "création société dubai"
 secondary: ["créer société dubai", "ouvrir societe a dubai", "societe dubai", "ouvrir une société à dubai", "monter une société à dubai", "créer une entreprise à dubai"]
 cluster: societe
-updated: 2026-11-27
+updated: 2026-12-01
 intro: "La création d’une société à Dubaï se fait en quatre temps : choisir l’activité, choisir la juridiction (mainland, zone franche ou offshore), obtenir la licence auprès de l’autorité compétente, puis demander les visas, ouvrir le compte bancaire et s’enregistrer aux impôts. Un étranger peut aujourd’hui détenir 100 % de sa société dans la grande majorité des activités. Comptez quelques jours à quelques semaines pour la licence, et plus longtemps pour la banque."
 essentials:
   - "La création d’une société à Dubaï se fait en quatre temps : activité, juridiction (mainland, zone franche ou offshore), licence, puis visas, compte bancaire et enregistrement fiscal."
@@ -13,7 +13,7 @@ essentials:
   - "Licence en zone franche : quelques jours, jusqu’à 14 jours ouvrés selon u.ae."
   - "L’impôt sur les sociétés est de 0 % sur la part du bénéfice imposable jusqu’à 375 000 AED et de 9 % au-delà."
   - "L’enregistrement à l’impôt sur les sociétés est obligatoire, dans les 3 mois suivant la création pour les sociétés créées depuis le 1er mars 2024 ; un retard est sanctionné par une amende de 10 000 AED."
-  - "La banque est le vrai goulot d’étranglement : le compte de la société prend de quelques semaines à plusieurs mois."
+  - "La banque est le vrai goulot d’étranglement : la Banque centrale vise 3 jours ouvrés pour un client jugé à faible risque, mais une société nouvelle aux associés étrangers fait souvent l’objet de vérifications plus longues."
 faq:
   - q: "Un étranger peut-il créer une société à Dubaï sans associé émirien ?"
     a: "Oui, dans la grande majorité des cas. En zone franche, la propriété étrangère à 100 % est la règle. Sur le mainland, elle est possible depuis 2021 pour la plupart des activités, à l’exception d’une liste limitée d’activités dites stratégiques."
@@ -34,6 +34,8 @@ sources:
     url: "https://mof.gov.ae/en/news/ministry-of-finance-announces-extension-of-small-business-relief-for-corporate-tax-purposes-until-31-december-2029/"
   - label: "Ministère de l’Économie (moet.gov.ae) : propriété des sociétés à 100 %"
     url: "https://www.moet.gov.ae/en/w/100-company-ownership"
+  - label: "Banque centrale des Émirats (CBUAE), Rulebook : règlement de protection des clients PME (art. 3.12, 4.46, 4.48 ; vérifié le 1er décembre 2026)"
+    url: "https://rulebook.centralbank.ae/en/rulebook/small-medium-sized-enterprises-sme-customer-protection-regulation"
   - label: "u.ae : impôt sur les sociétés"
     url: "https://u.ae/en/information-and-services/finance-and-investment/taxation/corporate-tax"
   - label: "Federal Tax Authority : délais d’enregistrement à l’impôt sur les sociétés (décision n° 3 de 2024)"
@@ -126,7 +128,7 @@ Voici des ordres de grandeur, qui varient selon la zone, la saison et la complé
 | Licence en zone franche | Quelques jours, jusqu’à 14 jours ouvrés selon u.ae |
 | Licence sur le mainland | Quelques jours à quelques semaines, selon l’activité et les autorisations |
 | Visa de résidence (après licence) | En général quelques semaines, avec un passage à Dubaï |
-| Compte bancaire de la société | De quelques semaines à plusieurs mois |
+| Compte bancaire de la société | 3 jours ouvrés visés par la Banque centrale pour un client à faible risque ; souvent plus long pour une société nouvelle (aucun délai officiel garanti) |
 | Enregistrement à l’impôt sur les sociétés | Dans les 3 mois suivant la création |
 
 La banque est le vrai goulot d’étranglement. Commencez à constituer le dossier bancaire en même temps que la licence.
@@ -171,7 +173,9 @@ Ce qui aide en général :
 - une présentation claire de l’activité, avec des premiers contrats ou devis ;
 - les relevés bancaires et justificatifs de l’origine du capital.
 
-Tout est expliqué dans notre guide pour [ouvrir un compte bancaire à Dubaï](/ouvrir-un-compte-bancaire-a-dubai/).
+Si la banque refuse, elle doit vous donner la raison par écrit, sauf quand elle touche à la lutte contre la criminalité financière (règlement PME de la Banque centrale, art. 3.12). Un retard qui ne vient pas de ces contrôles doit vous être expliqué et ne doit pas dépasser deux semaines (art. 4.48).
+
+Tout est expliqué dans notre guide pour [ouvrir un compte bancaire à Dubaï](/ouvrir-un-compte-bancaire-a-dubai/). En cas de refus, notre article sur le [refus de compte bancaire à Dubaï](/blog/refus-compte-bancaire-dubai/) détaille les causes et la marche à suivre.
 
 ## Obligations fiscales : impôt sur les sociétés et TVA
 

@@ -5,12 +5,12 @@ h1: "Why a UAE bank rejects a company account: the real reasons and what to do n
 keyword: "why uae bank rejects company account"
 secondary: ["uae business bank account rejected", "bank account rejected uae company", "dubai corporate account rejection reasons", "bank rejected my company account dubai", "reapply business bank account uae"]
 cluster: argent
-updated: 2026-11-28
+updated: 2026-12-01
 intro: "A UAE bank can decline a company account without long explanations, but it is not free to leave you with nothing. The Central Bank's rules require a written notice of refusal and, in principle, the reason, except when it relates to financial crime compliance. Behind most refusals sit the same causes: an activity the bank considers risky, ownership it cannot identify, funds it cannot trace, no real presence in the UAE, or an inconsistent file. A refusal is rarely final, but reapplying with the same file at the next bank usually gives the same answer."
 essentials:
   - "Central Bank rules (consumer standards and the SME regulation) require a written notice of refusal and the reason, except where the reason relates to financial crime compliance or where the law prohibits disclosure."
   - "Banks must record the reason for each refusal so that the Central Bank can review it: you can ask, and you can complain."
-  - "The SME rules set a target of three business days to open an account once all documents are provided, but the target does not apply where the bank is applying financial crime checks."
+  - "Under the SME rules (art. 4.46), banks must be able to open an account within three business days for applicants assessed as low money-laundering risk with standard documents; a delay not caused by financial crime checks must be explained and must not exceed two weeks (art. 4.48)."
   - "The most frequent causes are the activity, unclear owners or origin of funds, no real UAE presence, flows to sensitive countries and files that do not match each other."
   - "A trade licence never gives a right to an account: the decision belongs to the bank, under anti-money-laundering rules."
   - "Complaints: the bank acknowledges within 2 business days and answers within 30 business days (SME regulation); Sanadak, the financial ombudsman, handles unresolved complaints."
@@ -40,7 +40,7 @@ sources:
     url: "https://www.centralbank.ae/media/jufbkxml/sanadak-uae-s-first-financial-insurance-ombudsman-en.pdf"
 related: ["ouvrir-un-compte-bancaire-a-dubai", "creer-sa-societe-a-dubai", "zone-franche-dubai", "societe-offshore-dubai", "impots-dubai"]
 order: 64
-key: "en-uae-bank-account-rejected-reasons"
+key: "refus-compte-bancaire-dubai"
 image: "/assets/photos/en-uae-bank-account-rejected-reasons.webp"
 imageAlt: "A man rubs his face in frustration in front of his laptop"
 imageCredit: "Photo : Vitaly Gariev / Unsplash"
@@ -64,7 +64,8 @@ The SME Customer Protection Regulation (Circular 2/2026) replaces the earlier SM
 
 ### Timelines and complaints
 
-- **Three business days** is the Central Bank's target for opening an account, counted from the day you made the request and provided every document and piece of information needed. It is a target, and it is waived where the bank is applying financial crime compliance requirements.
+- **Three business days** is the Central Bank's target for opening an account (SME regulation, art. 4.46): banks must have systems able to open it in that time when the applicant is assessed as low money-laundering and terrorist-financing risk and the bank is satisfied with standard due diligence documents. A new company with foreign owners is often assessed at a higher risk level, so the target may not apply.
+- **Two weeks at most** for other delays (art. 4.48): a delay that is not caused by financial crime checks must be explained to you, its reason is recorded, and it must not exceed two weeks.
 - **Complaints:** the bank acknowledges a complaint in writing within 2 business days and gives its final written answer within 30 business days (SME regulation). If you are not satisfied, u.ae points to **Sanadak**, the financial ombudsman created by the Central Bank, for complaints against licensed institutions.
 
 A complaint will not force the bank to open an account: a bank may refuse a customer it cannot satisfactorily verify. But it can make the bank explain what it needs, correct a factual error or reconsider a complete file.
@@ -149,4 +150,4 @@ The right order is almost always: licence with a precise activity, resident visa
 
 Start in Dubai helps with company setup and the bank account, with a single point of contact, in your language (Arabic, French, English, Spanish, Dutch, Italian). We prepare the file, but only the bank decides, and nobody can promise an outcome. [Book a free first call](/en/#inscription).
 
-Last checked on the Central Bank rulebook and u.ae in November 2026.
+Last checked on the Central Bank rulebook (SME Customer Protection Regulation, art. 3.12, 4.46, 4.48, 4.52) and u.ae on 1 December 2026.

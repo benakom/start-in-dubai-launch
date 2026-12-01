@@ -9,5 +9,6 @@
   "visa-teletravail-dubai": { "en": "remote-work-visa-dubai", "es": "visado-teletrabajo-dubai", "nl": "remote-work-visum-dubai", "it": "visto-lavoro-da-remoto-dubai", "ar": "تأشيرة-العمل-عن-بعد-في-دبي" },
   "salaire-a-dubai": { "en": "salary-in-dubai", "es": "salario-en-dubai", "nl": "salaris-in-dubai", "it": "stipendio-a-dubai", "ar": "الرواتب-في-دبي" },
   "assurance-sante-dubai": { "en": "health-insurance-dubai", "es": "seguro-medico-dubai", "nl": "zorgverzekering-dubai", "it": "assicurazione-sanitaria-dubai", "ar": "التأمين-الصحي-في-دبي" },
-  "permis-de-conduire-dubai": { "en": "driving-licence-dubai", "es": "carnet-de-conducir-dubai", "nl": "rijbewijs-dubai", "it": "patente-di-guida-dubai", "ar": "رخصة-القيادة-في-دبي" }
+  "permis-de-conduire-dubai": { "en": "driving-licence-dubai", "es": "carnet-de-conducir-dubai", "nl": "rijbewijs-dubai", "it": "patente-di-guida-dubai", "ar": "رخصة-القيادة-في-دبي" },
+  "refus-compte-bancaire-dubai": { "en": "uae-bank-account-rejected-reasons" }
 }

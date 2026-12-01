@@ -159,7 +159,7 @@ Pour un salarié, le calcul est souvent plus simple : chez Mashreq NEO, par exem
 - **Confondre application de paiement et banque** : vérifiez la section du registre de la Banque centrale où figure l'établissement.
 - **Choisir une offre pour un taux d'épargne affiché** sans lire la condition (salaire viré, durée bloquée, plafond).
 - **Ignorer les frais des virements internationaux** quand vous envoyez de l'argent vers votre pays d'origine. Notre guide pour [transférer de l'argent à Dubaï](/transferer-de-l-argent-a-dubai/) compare les options et rappelle les règles de déclaration.
-- **Ouvrir le compte de la société avec une licence dont les activités ne correspondent pas à la réalité** : c'est une cause fréquente de refus ou de gel.
+- **Ouvrir le compte de la société avec une licence dont les activités ne correspondent pas à la réalité** : c'est une cause fréquente de refus ou de gel (voir [que faire après un refus de compte bancaire](/blog/refus-compte-bancaire-dubai/)).
 - **Laisser expirer son Emirates ID** : la banque peut restreindre le compte jusqu'à la mise à jour.
 - **Garder une seule banque** pour tout : un compte de secours dans un autre établissement évite d'être bloqué pendant un contrôle.
 - **Mélanger dépenses personnelles et professionnelles** sur le même compte : c'est mal vu de la banque et du fisc. Notre article sur la [comptabilité d'une société à Dubaï](/blog/comptabilite-audit-societe-dubai/) explique ce que vous devez pouvoir justifier.
