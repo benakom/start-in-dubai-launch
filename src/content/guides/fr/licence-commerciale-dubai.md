@@ -166,7 +166,7 @@ Une licence expirée bloque tout : facturation légale, renouvellement des visas
 
 ### Modifier ou fermer
 
-Ajouter une activité, changer d'associé ou de gérant se fait par une **modification de licence**, avec des frais. Fermer la société passe par une **procédure d'annulation** (licence, visas, carte d'établissement, et enregistrements fiscaux) : laisser la licence expirer ne ferme rien et accumule les pénalités.
+Ajouter une activité, changer d'associé ou de gérant se fait par une **modification de licence**, avec des frais. Fermer la société passe par une **procédure d'annulation** (licence, visas, carte d'établissement, et enregistrements fiscaux) : laisser la licence expirer ne ferme rien et accumule les pénalités. Notre guide pour [fermer sa société à Dubaï](/fermer-sa-societe-a-dubai/) détaille l'ordre des étapes, la liquidation et la radiation auprès de la FTA.
 
 ## Après la licence : les obligations à ne pas oublier
 

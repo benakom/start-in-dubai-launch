@@ -1,11 +1,11 @@
 ---
 title: "Création société Dubaï : étapes, coûts et choix de structure"
-description: "Création société Dubaï : mainland, zone franche ou offshore, étapes, documents, délais, coûts, visas, banque et impôt de 9 %. Le guide clair pour bien démarrer."
+description: "Création société Dubaï : mainland, zone franche ou offshore, étapes, documents, délais, coûts, visas, banque et impôt de 9 %. Le guide sourcé pour bien démarrer."
 h1: "Création de société à Dubaï : le guide complet, étape par étape"
 keyword: "création société dubai"
 secondary: ["créer société dubai", "ouvrir societe a dubai", "societe dubai", "ouvrir une société à dubai", "monter une société à dubai", "créer une entreprise à dubai"]
 cluster: societe
-updated: 2026-12-01
+updated: 2026-12-04
 intro: "La création d’une société à Dubaï se fait en quatre temps : choisir l’activité, choisir la juridiction (mainland, zone franche ou offshore), obtenir la licence auprès de l’autorité compétente, puis demander les visas, ouvrir le compte bancaire et s’enregistrer aux impôts. Un étranger peut aujourd’hui détenir 100 % de sa société dans la grande majorité des activités. Comptez quelques jours à quelques semaines pour la licence, et plus longtemps pour la banque."
 essentials:
   - "La création d’une société à Dubaï se fait en quatre temps : activité, juridiction (mainland, zone franche ou offshore), licence, puis visas, compte bancaire et enregistrement fiscal."
@@ -27,6 +27,8 @@ faq:
     a: "Une société de mainland ou de zone franche peut parrainer le visa de ses associés et de ses salariés, dans la limite d’un quota qui dépend surtout du bureau loué. Une société offshore, elle, ne donne droit à aucun visa."
   - q: "Combien de temps faut-il pour créer une société à Dubaï ?"
     a: "La licence peut être délivrée en quelques jours dans de nombreuses zones franches, et jusqu’à 14 jours ouvrés selon le portail officiel u.ae. Le visa prend en général quelques semaines. L’ouverture du compte bancaire est souvent l’étape la plus longue."
+  - q: "Que se passe-t-il si je veux fermer ma société plus tard ?"
+    a: "Il faut l’annuler, pas la laisser expirer : annulation des permis et visas, liquidation pour une société commerciale (avec 45 jours laissés aux créanciers sur le mainland de Dubaï), annulation de la licence, puis radiation auprès de la FTA. Pour l’impôt sur les sociétés, la décision FTA n° 6 de 2023 laisse 3 mois après la liquidation ou l’arrêt de l’activité, sous peine d’une amende de 1 000 AED par mois, plafonnée à 10 000 AED."
 sources:
   - label: "u.ae : étapes pour créer une entreprise sur le mainland"
     url: "https://u.ae/en/information-and-services/business/Doing-business/doing-business-on-the-mainland/steps-to-start-a-business-on-the-mainland"
@@ -211,6 +213,7 @@ Start in Dubai accompagne ce parcours de A à Z (société, compte bancaire, vis
 - **Oublier l’enregistrement fiscal.** Même sans bénéfice, l’absence d’enregistrement dans les délais coûte 10 000 AED.
 - **Négliger le dossier bancaire.** Une licence sans compte bancaire ne permet pas de facturer.
 - **Accepter un devis incomplet.** Exigez le détail : licence, bureau, visas, carte d’établissement, renouvellement.
+- **Ne pas penser à la sortie.** Une licence qu’on laisse expirer continue de générer des obligations. Le jour où le projet s’arrête, il faut une vraie fermeture : notre guide pour [fermer sa société à Dubaï](/fermer-sa-societe-a-dubai/) en donne l’ordre et les délais.
 - **Se croire non imposable dans son pays.** Quitter réellement la résidence fiscale de son pays d’origine se prépare et se prouve.
 
 ### Votre checklist de départ
@@ -230,6 +233,7 @@ Start in Dubai accompagne ce parcours de A à Z (société, compte bancaire, vis
 - [Société mainland à Dubaï : comment créer une LLC en droit local](/societe-mainland-dubai/)
 - [Créer sa société à Ras Al Khaimah, Sharjah ou Ajman : zones, visas et limites](/creer-sa-societe-hors-dubai/)
 - [Holding à Dubaï : quelle structure choisir, quel impôt, quelles limites](/holding-dubai/)
+- [Fermer sa société à Dubaï : liquidation, annulation de la licence et radiation fiscale](/fermer-sa-societe-a-dubai/)
 - [Renouveler son visa de résidence et sa licence à Dubaï : le calendrier et l'ordre des étapes](/blog/renouveler-visa-et-licence-dubai/)
 - [Comptabilité d'une société à Dubaï : tenue des comptes, audit et obligations](/blog/comptabilite-audit-societe-dubai/)
 - [Licence e-commerce à Dubaï : comment vendre en ligne légalement depuis les Émirats](/blog/licence-e-commerce-dubai/)

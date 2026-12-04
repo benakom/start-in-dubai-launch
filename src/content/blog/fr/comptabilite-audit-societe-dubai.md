@@ -192,6 +192,8 @@ Voici les principales amendes du barème de l'impôt sur les sociétés (décisi
 | Déposer une déclaration erronée | 500 AED, sauf correction avant la date limite |
 | Demander la radiation en retard | 1 000 AED par mois, plafonnés à 10 000 AED |
 
+Si vous fermez votre société, notre guide pour [fermer sa société à Dubaï](/fermer-sa-societe-a-dubai/) rappelle les délais de radiation à respecter.
+
 Côté zones franches, un dossier comptable incomplet peut aussi **bloquer le renouvellement de la licence**, et donc les visas qui en dépendent.
 
 ## Exemple chiffré : une société de conseil en zone franche

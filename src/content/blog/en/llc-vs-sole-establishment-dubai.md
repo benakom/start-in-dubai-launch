@@ -115,7 +115,7 @@ We did not find an official comparison of the total cost between the two forms, 
 Closing is where the difference becomes concrete. The Dubai government portal lists:
 
 - **Sole proprietorship:** cancel labour cards with MOHRE, then cancel the licence.
-- **Commercial company:** notarised General Assembly minutes confirming the liquidation and naming the liquidator, the liquidator's acceptance letter with a copy of the licence, the auditor's registration certificate and a notarised signature specimen, a certificate of dissolution (a fee of AED 520 is listed), an announcement in two Arabic local newspapers with a 45-day period for creditors, a final report and a declaration that no objections were received, then labour card cancellation.
+- **Commercial company:** notarised General Assembly minutes confirming the liquidation and naming the liquidator, the liquidator's acceptance letter with a copy of the licence, the auditor's registration certificate and a notarised signature specimen, a certificate of dissolution (Dubai.ae no longer shows a fee for it as of December 2026), an announcement in two Arabic local newspapers with a 45-day period for creditors, a final report and a declaration that no objections were received, then labour card cancellation.
 
 We cover the full sequence, including tax deregistration, in our guide to [closing a company in Dubai](/en/close-company-dubai/). Plan the exit when you choose the structure: a business that is simple to open can be simple to close, or not.
 

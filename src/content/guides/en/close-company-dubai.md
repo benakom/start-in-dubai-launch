@@ -5,13 +5,14 @@ h1: "How to close a company in Dubai: liquidation, licence cancellation and FTA 
 keyword: "close a company in dubai"
 secondary: ["company liquidation dubai", "cancel trade licence dubai", "how to close a free zone company in dubai", "fta deregistration corporate tax vat", "dissolve llc uae"]
 cluster: societe
-updated: 2026-11-28
+updated: 2026-12-04
 intro: "To close a company in Dubai you cancel the people first (work permits and visas), then the licence with the authority that issued it (the Department of Economy and Tourism on the mainland, or your free zone authority), then you deregister with the Federal Tax Authority for VAT and corporate tax. An LLC or other commercial company goes through a formal liquidation, with a liquidator and, on the Dubai mainland, a 45-day creditor notice. Skipping the tax deregistration is the common mistake: the company can be dead on paper and still owe returns and penalties."
 essentials:
   - "u.ae: any business must cancel its licence and related permits when it closes; for establishments and branches the owner submits it, for companies the liquidator does."
-  - "Dubai.ae lists different paths: a sole proprietorship cancels labour cards with MOHRE, while a commercial company needs notarised General Assembly minutes, a liquidator, a certificate of dissolution (AED 520 fee) and a liquidation notice in two Arabic newspapers."
+  - "Dubai.ae lists different paths: a sole proprietorship cancels labour cards with MOHRE, while a commercial company needs notarised General Assembly minutes, a liquidator, a certificate of dissolution and a liquidation notice in two Arabic newspapers."
   - "On the Dubai mainland, creditors have 45 days from the announcement to file claims, after which the liquidator and partners declare that no objection was received (Dubai.ae)."
   - "The FTA says a mandatory VAT deregistration application must be submitted within 30 business days of the obligation arising; the FTA then takes 30 business days to process a complete application, and the final return is due within 28 days of the effective date."
+  - "FTA Decision No. 6 of 2023: a company must apply for corporate tax deregistration within 3 months of ceasing to exist, ceasing business, dissolution or liquidation; a natural person has 3 months from ceasing the business."
   - "Corporate tax deregistration on liquidation or closure needs the licence cancellation document and financial statements up to the cancellation date; the FTA states a processing time of 40 working days and no fee."
   - "The FTA deregistration certificate is issued only after the final return is filed and approved and all outstanding tax and penalties are settled (VAT page)."
 faq:
@@ -30,15 +31,19 @@ faq:
 sources:
   - label: "u.ae: closing a business on the mainland"
     url: "https://u.ae/en/information-and-services/business/Doing-business/doing-business-on-the-mainland/closing-a-business-on-the-mainland-"
-  - label: "Dubai.ae: closing your business (documents by company type, 45-day creditor period)"
-    url: "https://dubai.ae/closing-your-business"
+  - label: "Dubai.ae: closing your business (documents by company type, 45-day creditor period, page modified 3 April 2026), checked 4 December 2026"
+    url: "https://www.dubai.ae/en/investing/closing-your-business"
   - label: "Federal Tax Authority: VAT deregistration (timeframes, documents, certificate)"
     url: "https://www.tax.gov.ae/en/services/vat.deregistration.aspx"
   - label: "Federal Tax Authority: corporate tax deregistration (grounds, documents, 40 working days)"
     url: "https://tax.gov.ae/en/services/corporate.tax.deregistration.aspx"
+  - label: "FTA Decision No. 6 of 2023 on the corporate tax deregistration timeline (3 months), unofficial translation published by the FTA, checked 4 December 2026"
+    url: "https://tax.gov.ae//Datafolder/Files/Pdf/2024/FTA%20Decision%20No.%206%20of%202023%20on%20the%20Tax%20Deregistration%20Timeline%20-%20for%20publishing.pdf"
+  - label: "Ministry of Finance: Cabinet Decision No. 75 of 2023 and its amendments (corporate tax penalties, line 3: late deregistration), checked 4 December 2026"
+    url: "https://mof.gov.ae/wp-content/uploads/2024/03/Cabinet-Decision-No.-75-of-2023-and-its-amendments-on-the-Administrative-Penalties-for-Violations-Related-to-the-Application-of-Federal-Decree-Law-No.-47-of-2022.pdf"
 related: ["creer-sa-societe-a-dubai", "societe-mainland-dubai", "zone-franche-dubai", "impot-sur-les-societes-dubai", "tva-dubai"]
 order: 76
-key: "en-close-company-dubai"
+key: "fermer-sa-societe-a-dubai"
 image: "/assets/photos/en-close-company-dubai.webp"
 imageAlt: "An empty open-plan office with unoccupied desks and chairs"
 imageCredit: "Photo : Bernd Dittrich / Unsplash"
@@ -94,7 +99,7 @@ A commercial company must be formally liquidated. For Dubai, Dubai.ae and u.ae d
 **Phase 1:**
 - Notarised General Assembly minutes confirming the liquidation and naming the liquidator.
 - The liquidator's acceptance letter, with a copy of the licence, the auditor's registration certificate and a notarised signature specimen.
-- A certificate of dissolution and liquidator appointment: AED 520 is listed, subject to legal advisor approval.
+- A certificate of dissolution and liquidator appointment, subject to the legal advisor's approval.
 - An announcement of the liquidation in **two Arabic local newspapers for one day**, which gives creditors **45 days** to file claims.
 
 **Phase 2:**
@@ -104,6 +109,8 @@ A commercial company must be formally liquidated. For Dubai, Dubai.ae and u.ae d
 - Copies of the General Assembly minutes and the dissolution certificate.
 
 Then submit the documents and visit the service centre to deregister the company. For companies, u.ae says the **liquidator** submits the cancellation.
+
+Dubai.ae no longer shows a fee on this page (version of 3 April 2026): ask the service centre or the Invest in Dubai portal for the current amount before you start.
 
 ### Branch of a foreign or local company
 
@@ -138,7 +145,7 @@ The FTA's VAT page covers cases such as a business that is no longer making taxa
 
 The FTA's corporate tax page lists liquidation or bankruptcy and closure of business among the grounds. For these, it asks for the **licence cancellation document** and **financial statements up to and including the licence cancellation date**. It states that the application is processed within **40 working days** of receipt of a complete application, that more information can add up to 40 working days, that an application not resubmitted within 60 calendar days of a request may be rejected, and that the service is free of charge.
 
-On the deadline: the FTA page refers to Decision No. 6 of 2023 on the deregistration timeline. We could not retrieve the text of that decision for this article. Summaries by tax firms state that a taxable person should apply **within 3 months** of ceasing business, dissolution or liquidation. Treat the 3-month rule as the one to plan around and check the decision on the FTA site. Penalties for late applications exist: sources disagree on amounts and we did not confirm them on an official page, so do not rely on a figure.
+On the deadline: FTA Decision No. 6 of 2023, in force since 1 June 2023 and published by the FTA in an unofficial English translation, says that a juridical person must file its deregistration application **within 3 months** of the date it ceases to exist, ceases business, is dissolved or liquidated, and that a natural person must file within 3 months of ceasing the business. Late applications are penalised: the official schedule (Cabinet Decision No. 75 of 2023, amended by Cabinet Decision No. 10 of 2024, line 3) sets **AED 1,000 per month of delay, up to AED 10,000**, for a deregistration application filed late.
 
 A natural person with a sole establishment is covered by the same FTA logic, with the natural-person turnover rules described in our guide to [tax in Dubai](/en/tax-in-dubai/).
 
@@ -156,7 +163,7 @@ The sequence has waiting periods that you cannot shorten: the 45-day creditor pe
 
 - **Letting the licence lapse** instead of cancelling it.
 - **Cancelling the company without deregistering from VAT and corporate tax.**
-- **Missing the FTA deadline**, which exposes you to penalties.
+- **Missing the FTA deadlines** (30 business days for VAT, 3 months for corporate tax), which exposes you to penalties.
 - **Closing the bank account before final payments.**
 - **Leaving employees' permits open**, which can create fines and block your own visa changes.
 - **Forgetting your own visa** if the company sponsors you.
@@ -166,4 +173,4 @@ The sequence has waiting periods that you cannot shorten: the 45-day creditor pe
 
 Start in Dubai supports people from A to Z (company, bank account, visas, housing, schools), with a single point of contact, in your language (Arabic, French, English, Spanish, Dutch, Italian). We are not a law firm or an auditor: a liquidation needs a liquidator and, for the final accounts, an auditor, and the FTA decides on deregistration. If you are choosing between closing and restructuring, or planning your next structure, [book a free first call](/en/#inscription).
 
-Last checked on u.ae, Dubai.ae and the Federal Tax Authority pages in November 2026. Procedures, fees and deadlines change: the authority concerned remains the reference.
+Last checked on u.ae, Dubai.ae and the Federal Tax Authority pages on 4 December 2026. Procedures, fees and deadlines change: the authority concerned remains the reference.
