@@ -177,7 +177,7 @@ Ce qui aide en général :
 
 Si la banque refuse, elle doit vous donner la raison par écrit, sauf quand elle touche à la lutte contre la criminalité financière (règlement PME de la Banque centrale, art. 3.12). Un retard qui ne vient pas de ces contrôles doit vous être expliqué et ne doit pas dépasser deux semaines (art. 4.48).
 
-Tout est expliqué dans notre guide pour [ouvrir un compte bancaire à Dubaï](/ouvrir-un-compte-bancaire-a-dubai/). En cas de refus, notre article sur le [refus de compte bancaire à Dubaï](/blog/refus-compte-bancaire-dubai/) détaille les causes et la marche à suivre.
+Tout est expliqué dans notre guide pour [ouvrir un compte bancaire à Dubaï](/ouvrir-un-compte-bancaire-a-dubai/), et le cas des associés qui ne vivent pas aux Émirats dans notre guide du [compte bancaire de société à Dubaï](/compte-bancaire-societe-dubai/). En cas de refus, notre article sur le [refus de compte bancaire à Dubaï](/blog/refus-compte-bancaire-dubai/) détaille les causes et la marche à suivre.
 
 ## Obligations fiscales : impôt sur les sociétés et TVA
 

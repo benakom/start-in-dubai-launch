@@ -57,7 +57,7 @@ Avant de chercher la cause, il faut savoir dans quelle situation vous êtes, car
 
 Dans les trois cas, une règle vaut pour tout le reste de ce guide : **tout se fait par écrit**, avec la date et la référence du dossier. Un échange téléphonique ne prouve rien si vous devez ensuite réclamer.
 
-Si vous n'avez pas encore déposé de demande, commencez par notre guide pour [ouvrir un compte bancaire à Dubaï](/ouvrir-un-compte-bancaire-a-dubai/) : il décrit les documents, l'ordre des étapes et les différences entre compte personnel et compte de société.
+Si vous n'avez pas encore déposé de demande, commencez par notre guide pour [ouvrir un compte bancaire à Dubaï](/ouvrir-un-compte-bancaire-a-dubai/) : il décrit les documents, l'ordre des étapes et les différences entre compte personnel et compte de société. Pour le compte d'une société, et surtout si ses associés vivent à l'étranger, voyez aussi notre guide du [compte bancaire de société à Dubaï](/compte-bancaire-societe-dubai/).
 
 ## Ce que la banque vérifie, et pourquoi
 

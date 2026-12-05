@@ -66,7 +66,7 @@ Le compte bancaire est souvent l’étape où les projets à Dubaï s’arrêten
 
 ### Le bon ordre des démarches
 
-Le bon ordre est presque toujours le même : visa de résidence, puis Emirates ID, puis compte personnel, puis compte de la société. Vouloir ouvrir le compte de la société avant d’avoir sa résidence est l’une des causes de blocage les plus fréquentes. Notre guide pour [ouvrir un compte bancaire à Dubaï](/ouvrir-un-compte-bancaire-a-dubai/) explique pourquoi. Si votre visa n’est pas encore en place, nous le traitons en premier avec notre service [Golden Visa et visas de résidence](/services/golden-visa-visas-dubai/).
+Le bon ordre est presque toujours le même : visa de résidence, puis Emirates ID, puis compte personnel, puis compte de la société. Vouloir ouvrir le compte de la société avant d’avoir sa résidence est l’une des causes de blocage les plus fréquentes. Notre guide pour [ouvrir un compte bancaire à Dubaï](/ouvrir-un-compte-bancaire-a-dubai/) explique pourquoi, et notre guide du [compte bancaire de société](/compte-bancaire-societe-dubai/) détaille les pièces et les délais réels. Si votre visa n’est pas encore en place, nous le traitons en premier avec notre service [Golden Visa et visas de résidence](/services/golden-visa-visas-dubai/).
 
 ### Le choix de la banque
 

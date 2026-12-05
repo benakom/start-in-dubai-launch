@@ -1,11 +1,11 @@
 ---
-title: "Ouvrir un compte bancaire à Dubaï : documents, délais, banques"
-description: "Ouvrir un compte bancaire à Dubaï, résident ou non : documents, KYC, délais, solde minimum, banques classiques ou numériques, et causes de refus."
+title: "Ouvrir un compte bancaire à Dubaï en 2026 : pièces, délais, refus"
+description: "Ouvrir un compte bancaire à Dubaï, résident ou non : pièces demandées, délais réels, solde minimum, banques classiques ou numériques, et comment éviter un refus."
 h1: "Ouvrir un compte bancaire à Dubaï : compte personnel, compte professionnel et pièges à éviter"
 keyword: "ouvrir un compte bancaire à dubai"
 secondary: ["banque dubai", "banque à dubai", "compte bancaire non résident", "ouvrir un compte en banque à dubai", "compte professionnel dubai"]
 cluster: argent
-updated: 2026-12-01
+updated: 2026-12-05
 intro: "On peut ouvrir un compte bancaire à Dubaï en tant que résident, avec son Emirates ID et son visa, en général en quelques heures à quelques jours. Sans résidence, certaines banques proposent des comptes pour non-résidents, plus limités et plus exigeants en justificatifs. Le compte professionnel d'une société est plus long à obtenir, car la banque vérifie l'activité, les associés et l'origine des fonds."
 essentials:
   - "Un résident peut ouvrir un compte avec son Emirates ID et son visa : u.ae indique une approbation en général de quelques heures à quelques jours, selon la banque."
@@ -25,6 +25,8 @@ faq:
     a: "Chaque banque fixe son solde minimum, avec des frais mensuels si vous passez en dessous. Pour un compte personnel classique, il est souvent de l'ordre de quelques milliers de dirhams, et certains comptes n'en exigent pas si votre salaire y est versé. Le montant exact figure dans la fiche d'information clé (Key Facts Statement) de la banque."
   - q: "Pourquoi les banques refusent-elles certains comptes professionnels ?"
     a: "Les refus viennent surtout d'une activité jugée à risque, d'une origine des fonds mal justifiée, d'un manque de présence réelle aux Émirats (pas de bureau, pas d'associé résident) ou d'un dossier incohérent. Un dossier clair et complet dès le départ réduit fortement ce risque."
+  - q: "Combien de temps faut-il pour ouvrir le compte d'une société ?"
+    a: "Le règlement PME de la Banque centrale des Émirats vise trois jours ouvrés à partir d'un dossier complet, mais cet objectif ne s'applique pas pendant les contrôles de criminalité financière, fréquents pour une société nouvelle à associés étrangers. Comptez plutôt en semaines. Notre guide du compte bancaire de société détaille les étapes, les pièces et les options sans résidence."
 sources:
   - label: "u.ae : Banking in the UAE (ouverture de compte, documents, IBAN, réclamations)"
     url: "https://u.ae/en/information-and-services/finance-and-investment/banking-in-uae"
@@ -97,7 +99,7 @@ Notre conseil : si votre projet d'installation est sérieux, il est souvent plus
 
 ## Le compte professionnel (compte de société)
 
-C'est l'étape la plus délicate de la [création d'une société à Dubaï](/creer-sa-societe-a-dubai/). La licence commerciale ne donne pas droit à un compte : la banque décide après sa propre analyse.
+C'est l'étape la plus délicate de la [création d'une société à Dubaï](/creer-sa-societe-a-dubai/). La licence commerciale ne donne pas droit à un compte : la banque décide après sa propre analyse. Cette section résume l'essentiel ; notre guide dédié au [compte bancaire de société à Dubaï](/compte-bancaire-societe-dubai/) va plus loin, en particulier si les associés ne vivent pas aux Émirats.
 
 ### Documents courants
 
@@ -112,7 +114,7 @@ C'est l'étape la plus délicate de la [création d'une société à Dubaï](/cr
 
 ### Délais
 
-Comptez nettement plus que pour un compte personnel. La banque vérifie la société, ses associés, ses bénéficiaires effectifs et l'activité prévue. Elle peut poser des questions complémentaires ou demander un entretien. Le délai dépend surtout de la qualité du dossier : un dossier incomplet est la première cause de retard.
+Comptez nettement plus que pour un compte personnel. La banque vérifie la société, ses associés, ses bénéficiaires effectifs et l'activité prévue. Elle peut poser des questions complémentaires ou demander un entretien. Le délai dépend surtout de la qualité du dossier : un dossier incomplet est la première cause de retard. Le règlement PME de la Banque centrale fixe un objectif de trois jours ouvrés à partir d'un dossier complet, mais il ne vaut pas pendant les contrôles de conformité : voir le [calendrier réaliste d'un compte de société](/compte-bancaire-societe-dubai/#un-calendrier-réaliste).
 
 ### Zone franche ou continent : un impact sur la banque ?
 
@@ -185,6 +187,7 @@ Ouvrir un compte va de pair avec la fiscalité de votre installation : lisez aus
 
 ## Pour aller plus loin
 
+- [Compte bancaire de société à Dubaï : ce qui est possible, avec ou sans résidence](/compte-bancaire-societe-dubai/)
 - [Impôt sur les sociétés à Dubaï : taux, free zones et obligations, pas à pas](/impot-sur-les-societes-dubai/)
 - [Résidence fiscale à Dubaï : devenir résident et obtenir son certificat](/residence-fiscale-dubai/)
 - [TVA à Dubaï : ce que toute entreprise doit savoir](/tva-dubai/)

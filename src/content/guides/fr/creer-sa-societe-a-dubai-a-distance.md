@@ -100,7 +100,7 @@ Les voies de résidence liées à une société (visa d'associé, Green Visa, Go
 
 Vous pouvez détenir et diriger une société de Dubaï sans y vivre. Trois sujets deviennent alors plus délicats :
 
-- **la banque** : sans visa de résidence et sans présence, beaucoup de banques hésitent. Elles doivent identifier les associés et les bénéficiaires effectifs (en général les personnes qui détiennent au moins 25 % des parts ou des droits de vote, selon le ministère de l'Économie). Si la banque refuse, notre article sur le [refus de compte bancaire à Dubaï](/blog/refus-compte-bancaire-dubai/) explique ce qu'elle doit vous dire et comment redéposer ;
+- **la banque** : sans visa de résidence et sans présence, beaucoup de banques hésitent. Elles doivent identifier les associés et les bénéficiaires effectifs (en général les personnes qui détiennent au moins 25 % des parts ou des droits de vote, selon le ministère de l'Économie). Les pièces à préparer et les options sans résidence sont dans notre guide du [compte bancaire de société à Dubaï](/compte-bancaire-societe-dubai/). Si la banque refuse, notre article sur le [refus de compte bancaire à Dubaï](/blog/refus-compte-bancaire-dubai/) explique ce qu'elle doit vous dire et comment redéposer ;
 - **la signature** : un signataire qui vit loin doit pouvoir signer et répondre vite aux demandes de la banque et de l'autorité ;
 - **la substance** : pour certains régimes fiscaux, notamment le régime à 0 % de certaines sociétés de zone franche, la société doit avoir une activité réelle aux Émirats. Ce point se vérifie avec un fiscaliste.
 

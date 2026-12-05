@@ -27,5 +27,6 @@
   "zone-franche-dubai": { "en": "free-zone-dubai", "es": "zona-franca-dubai", "nl": "vrije-zone-dubai", "it": "zona-franca-dubai", "ar": "المنطقة-الحرة-في-دبي" },
   "visa-investisseur-dubai": { "en": "investor-visa-dubai" },
   "creer-sa-societe-a-dubai-a-distance": { "en": "set-up-company-dubai-remotely" },
-  "fermer-sa-societe-a-dubai": { "en": "close-company-dubai" }
+  "fermer-sa-societe-a-dubai": { "en": "close-company-dubai" },
+  "compte-bancaire-societe-dubai": { "en": "business-bank-account-dubai-non-resident" }
 }

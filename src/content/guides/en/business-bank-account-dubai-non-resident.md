@@ -40,7 +40,7 @@ sources:
     url: "https://www.centralbank.ae/media/jufbkxml/sanadak-uae-s-first-financial-insurance-ombudsman-en.pdf"
 related: ["ouvrir-un-compte-bancaire-a-dubai", "creer-sa-societe-a-dubai", "zone-franche-dubai", "societe-offshore-dubai", "visa-residence-dubai"]
 order: 63
-key: "en-business-bank-account-dubai-non-resident"
+key: "compte-bancaire-societe-dubai"
 image: "/assets/photos/en-business-bank-account-dubai-non-resident.webp"
 imageAlt: "A bank card resting on a laptop keyboard, ready for online banking"
 imageCredit: "Photo : CardMapr.nl / Unsplash"
